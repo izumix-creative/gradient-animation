@@ -1,0 +1,147 @@
+@charset "utf-8";
+
+
+.POST678  {
+	width: 100%;
+	max-width: 1000px;
+	aspect-ratio: 5 / 3;
+    position: relative;
+    overflow: hidden;
+    margin: 0 auto;
+
+	background-image: url("../images/mebuki.jpg");
+	background-size: cover;
+	background-position: center;
+}
+
+.POST678 .test1126_01 {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        -45deg,
+        rgba(238, 119, 82, 0.35),
+        rgba(231, 60, 126, 0.35),
+        rgba(35, 166, 213, 0.35),
+        rgba(35, 213, 171, 0.35)
+    );
+
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.description {
+    text-align: center;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.memo {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #f5f2fa;
+    border-radius: 12px;
+}
+
+.memo h2 {
+    font-size: 20px;
+    color: #493b62;
+    margin-bottom: 15px;
+}
+
+.memo ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.memo li {
+    padding: 8px 16px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    color: #493b62;
+    font-size: 14px;
+}
+
+.footer {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.8;
+    border-top: 1px solid #eee;
+}
+
+.source-area {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.source-area h2 {
+    text-align: center;
+    color: #493b62;
+    margin-bottom: 25px;
+}
+
+.source-item {
+    margin-bottom: 15px;
+}
+
+.source-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e9e2f2;
+    color: #493b62;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.source-content {
+    background-color: #292936;
+    color: #f5f5f5;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 8px;
+    overflow-x: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.source-content pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.source-content {
+    position: relative;
+}
+
+.copy-button {
+    display: block;
+    margin-left: auto;
+    margin-bottom: 10px;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
